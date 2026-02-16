@@ -2,22 +2,28 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Student Task Manager</title>
+    <title>Gaming Hub</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <div class="container">
-        <h1>📚 Student Task Manager</h1>
-
-        <div class="input-section">
-            <input type="text" id="taskInput" placeholder="Enter your task...">
-            <button onclick="addTask()">Add Task</button>
-        </div>
-
-        <ul id="taskList"></ul>
+<header>
+    <h1>🎮 Gaming Hub</h1>
+    <div class="controls">
+        <input type="text" id="search" placeholder="Search games...">
+        <button id="themeToggle">🌙</button>
     </div>
+</header>
 
-    <script src="script.js"></script>
+<section class="games" id="gameList">
+    <!-- Games will load dynamically -->
+</section>
+
+<section class="favorites">
+    <h2>⭐ Favorite Games</h2>
+    <ul id="favList"></ul>
+</section>
+
+<script src="script.js"></script>
 </body>
 </html>
